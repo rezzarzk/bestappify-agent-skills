@@ -1,0 +1,21 @@
+{
+  "name": "bestappify",
+  "version": "1.0.0",
+  "description": "Shopify App Store growth from inside Claude Code: 17 Agent Skills (ASO week, competitor watch, market research, ship-to-listing and more) and the BestAppify MCP server, connected with OAuth.",
+  "author": {
+    "name": "BestAppify",
+    "url": "https://bestappify.com"
+  },
+  "homepage": "https://bestappify.com/skills",
+  "repository": "https://github.com/rezzarzk/bestappify-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "shopify-app-store",
+    "aso",
+    "mcp",
+    "competitor-watch",
+    "changelog"
+  ],
+  "privacyPolicyUrl": "https://bestappify.com/privacy"
+}

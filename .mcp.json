@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bestappify": {
+      "type": "http",
+      "url": "https://bestappify.app/api/mcp"
+    }
+  }
+}

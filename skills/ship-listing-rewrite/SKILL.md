@@ -60,10 +60,10 @@ is #42 for is a different piece of work.
 
 ## 3. Draft, then review, then show the user
 
-- `propose_listing_rewrite({app, focus_terms: [...]})` — the tagline and
+- `propose_listing_rewrite({app, focus_keywords: [...]})` — the tagline and
   description are rewritten against your shortlist. Costs one AI review from
   the day's cap.
-- `review_listing_draft({app, tagline, description})` — reads the draft back
+- `review_listing_draft({app, proposed_tagline, proposed_description})` — reads the draft back
   critically. Run it before the user sees the copy. If it flags a problem,
   rewrite that section yourself and re-review.
 

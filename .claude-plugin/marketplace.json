@@ -1,0 +1,23 @@
+{
+  "name": "bestappify",
+  "owner": {
+    "name": "BestAppify"
+  },
+  "metadata": {
+    "description": "Shopify App Store intelligence for Claude Code: Agent Skills plus the BestAppify MCP server.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "bestappify",
+      "source": "./",
+      "description": "Shopify App Store growth from inside Claude Code: 17 Agent Skills (ASO week, competitor watch, market research, ship-to-listing and more) and the BestAppify MCP server, connected with OAuth.",
+      "version": "1.0.0",
+      "homepage": "https://bestappify.com/skills",
+      "repository": "https://github.com/rezzarzk/bestappify-agent-skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["shopify", "shopify-app-store", "aso", "mcp", "competitor-watch", "changelog"]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # BestAppify Agent Skills
 
-Fourteen Agent Skills that teach Claude, Cursor or any MCP-aware agent how to
+Seventeen Agent Skills that teach Claude, Cursor or any MCP-aware agent how to
 actually *run* work against the live Shopify App Store — rankings, competitors,
 reviews, listing changes, revenue — rather than just answer questions about it.
 
@@ -29,9 +29,29 @@ otherwise make it confidently wrong.
 | [`ship-listing-rewrite`](skills/ship-listing-rewrite/SKILL.md) | Rewrites the listing against the terms that actually earned installs — from the app's own GA4, not the crawl. Drafts, reviews the draft critically, and puts the chosen terms under daily watch. |
 | [`install-attribution-weekly`](skills/install-attribution-weekly/SKILL.md) | Weekly install-attribution for one app: which search terms earned installs (GA4), which stores actually installed, and how that moved MRR and churn (Partner API). The join no other Shopify tool can do. |
 | [`rival-passed-me-today`](skills/rival-passed-me-today/SKILL.md) | Today read, not weekly: find the single competitor who overtook your app in the last day or two, name the move that did it, and decide in one word whether to answer with copy, price, reviews or just watch. |
+| [`ship-to-listing`](skills/ship-to-listing/SKILL.md) | Run it in your app's git repo after a release: reads the commits since the last one, keeps what a merchant would notice, and returns a changelog entry, a listing-copy suggestion against your live page, and one dated rival note. You paste it into Shopify yourself. |
+| [`setup-first-app`](skills/setup-first-app/SKILL.md) | First-run setup from inside the chat: finds your Shopify app, adds it to the account and puts one keyword under daily watch. |
+| [`weekly-category-listen`](skills/weekly-category-listen/SKILL.md) | What your market said this week: community threads that named your app or keywords, the category's complaint themes, and the one thread worth opening. |
 | [`affiliate-partner-finder`](skills/affiliate-partner-finder/SKILL.md) | Real cross-promotion, affiliate or integration candidates in one App Store category — apps the catalog holds, above a rating floor, with the public listing email the vendor already published. Never drafts the outreach itself. |
 
 ## Install
+
+### Claude Code: one plugin, everything included
+
+This repo is also a Claude Code plugin marketplace. Inside Claude Code:
+
+```
+/plugin marketplace add rezzarzk/bestappify-agent-skills
+/plugin install bestappify@bestappify
+```
+
+(On Claude Code 2.1.275 or later, `/plugin install bestappify --marketplace rezzarzk/bestappify-agent-skills` does both in one line.)
+
+That installs all seventeen skills and connects the BestAppify MCP server.
+Run `/mcp`, pick **bestappify** and sign in — OAuth, free plan, no card, no key
+to paste. Skills are namespaced, e.g. `/bestappify:ship-to-listing`.
+
+Every other agent: the two steps below.
 
 ### 1. Connect the MCP server
 
@@ -40,7 +60,7 @@ install (OAuth, free plan, no card):
 
 <https://bestappify.com/mcp?utm_source=github&utm_medium=repo&utm_campaign=agent-skills>
 
-Or point your own client at `https://bestappify.com/mcp` with an API key from
+Or point your own client at `https://bestappify.app/api/mcp` with an API key from
 your dashboard.
 
 ### 2. Drop the skills into your agent
@@ -103,3 +123,4 @@ read every message.
 - Skills page: <https://bestappify.com/skills>
 - MCP server: <https://bestappify.com/mcp>
 - API reference: <https://bestappify.com/docs/api>
+- Privacy: <https://bestappify.com/privacy>
