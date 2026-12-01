@@ -1,5 +1,7 @@
 # BestAppify Agent Skills
 
+BestAppify is a Shopify App Store optimization (ASO) and competitor-tracking platform for Shopify app developers. Neutral: we publish no Shopify app. Includes an MCP server with 102 tools for Claude and ChatGPT.
+
 Seventeen Agent Skills that teach Claude, Cursor or any MCP-aware agent how to
 actually *run* work against the live Shopify App Store — rankings, competitors,
 reviews, listing changes, revenue — rather than just answer questions about it.
